@@ -1,16 +1,33 @@
-# eslamicapp
+# Deen · Islamic companion app
 
-A new Flutter project.
+A small Flutter app for daily worship: prayer times based on your location, a Quran reading library, and a first-run introduction.
 
-## Getting Started
+## Features
 
-This project is a starting point for a Flutter application.
+- Prayer times calculated from your location (`adhan`, `geolocator`)
+- Quran reading library
+- First-run introduction screens
+- Local preferences that survive restarts
 
-A few resources to get you started if this is your first Flutter project:
+## Built with
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+| Area | Choice |
+| :--- | :--- |
+| State | `flutter_bloc` |
+| Prayer times | `adhan`, `geolocator` |
+| Quran | `quran_library` |
+| Storage | `get_storage`, `path_provider` |
+| UI | `introduction_screen`, `gap`, `intl` |
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+## Run it
+
+```bash
+git clone https://github.com/MahmoudSolimanf74/Deen.git
+cd Deen
+flutter pub get
+flutter run
+```
+
+## Contact
+
+Mahmoud Soliman · MahmoudSolimanf74@gmail.com
